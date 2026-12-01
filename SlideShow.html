@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Standing Desk Configurator</title>
+    <link rel="stylesheet" href="style/Slideshow.css">
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <h1>Standing Desk Configurator</h1>
+    </div>
+</header>
+
+<section class="desk-configurator">
+    <div class="container">
+        <h2>Customize Your Standing Desk</h2>
+
+        <form id="customize-form">
+            <div class="desk-option">
+                <label for="color">Color:</label>
+                <select id="color" name="color">
+                    <option value="oak">Oak</option>
+                    <option value="white">White</option>
+                    <option value="black">Black</option>
+                </select>
+            </div>
+
+            <div class="desk-option">
+                <label for="height">Height (inches):</label>
+                <input type="number" id="height" name="height" min="24" max="48" step="1" value="36">
+            </div>
+
+            <div class="desk-option">
+                <label for="width">Width (inches):</label>
+                <input type="number" id="width" name="width" min="36" max="72" step="1" value="48">
+            </div>
+
+            <div class="desk-option">
+                <label for="price">Price:</label>
+                <input type="text" id="price" name="price" readonly>
+            </div>
+
+            <div class="desk-option">
+                <label for="desk-type">Desk Type:</label>
+                <select id="desk-type" name="desk-type">
+                    <option value="fixed">Fixed</option>
+                    <option value="adjustable">Adjustable</option>
+                    <!-- Add more desk types as needed -->
+                </select>
+            </div>
+
+            <button type="button" onclick="calculatePrice()">Calculate Price</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2024 Standing Desk Configurator. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

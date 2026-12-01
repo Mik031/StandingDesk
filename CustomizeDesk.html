@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Standing Desk Configurator</title>
+    <link rel="stylesheet" type="text/css" href="style/SDCstyles.css">
+</head>
+<body>
+
+<header>
+     <div id="RisingDeskFR" >   <h2>FlexiRise</h> </div>
+    <nav id="RisingDeskHDtext">
+            <a href=".html">Home</a>
+            <a href="RisingDesk.html">Rising Desks</a>
+            <a href="Basket.html">Basket</a>
+            <a href="ContactUsPage.html">Contact Us Page</a>
+            <a href="Healthbenefits.html">Health Benefit</a>
+
+        </nav>
+</header>
+
+<section class="desk-configurator">
+    <div class="container-1">
+        
+
+        <h1>Customize Your Standing Desk</h1>
+
+        <form id="customize-form">
+            <div class="desk-option">
+                <label for="color">Color:</label>
+                <select id="color" name="color">
+                    <option value="oak">Oak</option>
+                    <option value="white">White</option>
+                    <option value="black">Black</option>
+                    <option value="gray">Gray</option>
+                    <option value="blue">Blue</option>
+                </select>
+            </div>
+
+            <div class="desk-option">
+                <label for="material">Material:</label>
+                <select id="material" name="material">
+                    <option value="wood">Wood</option>
+                    <option value="metal">Metal</option>
+                     <option value="plastic">Plastic</option>
+                    
+                </select>
+            </div>
+
+            <div class="desk-option">
+                <label>Height (inches):</label>
+                <input type="number" id="height" name="height" min="24" max="48" step="1" value="36">
+            </div>
+
+            <div class="desk-option">
+                <label>Width (inches):</label>
+                <input type="number" id="width" name="width" min="36" max="72" step="1" value="48">
+            </div>
+
+            <div class="desk-option">
+                <label>Price:</label>
+                <input type="text" id="price" name="price" readonly>
+            </div>
+
+            <div class="desk-option">
+                <label>Desk Type:</label>
+                <select id="desk-type" name="desk-type">
+                    <option value="fixed">Fixed</option>
+                    <option value="adjustable">Adjustable</option>
+                   <option value="corner">Corner</option>
+                    <option value="floating">Floating</option>
+                </select>
+            </div>
+
+            <div class="desk-option">
+                <label>Additional Features:</label>
+                <input type="checkbox" id="drawer" name="features" value="drawer">
+                <label>Drawer</label>
+
+                <input type="checkbox" id="usb-ports" name="features" value="usb-ports">
+                <label>USB Ports</label>
+
+            </div>
+
+            <button type="button" onclick="calculatePrice()">Calculate Price</button>
+        </form>
+    </div>
+</section>
+<div class="CMD">
+    <h2>Create your work space with FlexiRise</h2>
+<p>Welcome to our Standing Desk Configurator! Experience the joy of creating a personalized workspace tailored to your preferences. Choose your desk's color, material, and size to match your style. Adjust the height, add convenient features like drawers or USB ports, and watch your dream desk come to life. With our easy-to-use customization options, you're not just buying a desk; you're crafting a space that reflects your unique needs and personality. Elevate your work experience with a desk that's as unique as you are!</p>
+</div>
+<br>
+<br>
+<footer>
+    <div class="container">
+<div class="about-us">
+<h3>About Us</h3>
+<p>StandingDesks is a global leader in kinetic furniture, renowned for its seamless, sturdy, eco-conscious, and comfortable designs.</p>
+<ul>
+<li>
+<span><i class="fa-solid fa-location-dot"></i></span>
+<span>Hua Chiao Comm Ctr, 678 Nathan Rd,<br>
+                              Mongkok, Kowloon, Hong Kong, 999077</span>
+</li>
+<li>
+<span><i class="fa-solid fa-phone"></i></span>
+<a>+1 888-253-4559</a>
+</li>
+<li>
+<span><i class="fa-solid fa-envelope"></i></span>
+<a>standingdesks@gmail.com</a>
+</li>
+</ul>
+</div>
+<div class="store-info">
+<h3>STORE INFORMATION</h3>
+<ul>
+<li><a>About</a></li>
+<li><a>FAQ</a></li>
+<li><a>Privacy Policy</a></li>
+<li><a>Help</a></li>
+<li><a>Terms & Conditions</a></li>
+<li><a>Contact</a></li>
+</ul>
+</div>
+<div class="products">
+<h3>PRODUCTS</h3>
+<ul>
+<li><a>Gaming Desks</a></li>
+<li><a>Home Office Desks</a></li>
+<li><a>Student Desks</a></li>
+<li><a>Portable Desks</a></li>
+<li><a>Industrial Desks</a></li>
+<li><a>Writing Desks</a></li>
+</ul>
+</div>
+<div class="share">
+
+<ul>
+<li><i class="fa-brands fa-facebook"></i></li>
+<li><i class="fa-brands fa-twitter"></i></li>
+<li><i class="fa-brands fa-youtube"></i></li>
+<li><i class="fa-brands fa-linkedin"></i></li>
+</ul>
+</div>
+</div>
+
+    <p>&copy; 2023 FlexiRise. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

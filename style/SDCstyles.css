@@ -1,0 +1,1926 @@
+* {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+body {
+    background: #FAFAFA;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    line-height: 1.6;
+
+}
+
+header {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #DDD0C8;
+    flex-direction: column;
+    display: flex;
+    width: 100%;
+}
+
+footer {
+    color: black;
+    background-color: lightgray;
+    height: auto;
+    text-align: center;
+    width: 100%;
+    padding: 20px 0;
+}
+
+/*.dashboard
+{
+	display:flex;
+	flex-wrap:wrap;
+	justify-content: center;
+	width:100%;
+
+}*/
+/*.content-1 {
+    display: flex;
+    height:700px;
+    width:200px;
+}*/
+
+/**Testing**/
+
+
+
+
+
+
+/* ---Intro ---*/
+/*For Home Page*/
+/* For slide show*/
+.HomeHeaderT {
+    display: flex;
+    padding: 10px;
+    text-align: center;
+    opacity: 0;
+    animation: fadeIn 1s forwards;
+}
+
+.HomeHeader {
+    text-align: center;
+}
+
+.HomePageSlideShow {
+    position: relative;
+    margin: auto;
+    overflow: hidden;
+    display: flex;
+
+    max-width: 100%;
+}
+
+.SlideShowImages {
+    display: flex;
+    animation: slideshow 12s infinite;
+    transition: transform 1s ease-in-out;
+    width: 100%;
+}
+
+.SlideShowImages div {
+    flex: 1 1 100%;
+    /* Fixed width for each div */
+}
+
+.SlideShowImages img {
+    opacity: 0;
+    transition: opacity 2s ease-in-out;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.SlideShowImages img:first-child {
+    opacity: 1;
+}
+
+.SlideShow-1,
+.SlideShow-2,
+.SlideShow-3 .SlideShow-4 {
+    width: 100%;
+}
+
+@keyframes slideshow {
+
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    20% {
+        transform: translateX(0);
+    }
+
+    40% {
+        transform: translateX(-100%);
+    }
+
+    60% {
+        transform: translateX(-100%);
+    }
+
+    80% {
+        transform: translateX(-200%);
+    }
+
+    100% {
+        transform: translateX(-250%);
+    }
+
+}
+
+.SlideShow-1 img {
+    width: 920px;
+    height: 720px;
+}
+
+.SlideShow-2 img {
+    width: 930px;
+    height: 720px;
+}
+
+.SlideShow-3 img {
+    width: 1000px;
+    height: 720px;
+}
+
+.SlideShow-4 img {
+    width: 1000px;
+    height: 720px;
+}
+
+#slideshowtext {
+    left: 35%;
+    top: 200px;
+
+    width: 50%;
+    height: auto;
+    flex: 1;
+    z-index: 0;
+    font-size: 30px;
+    position: absolute;
+    transform: translateX(-50%);
+    text-align: left;
+    font-weight: bold;
+    color: white;
+}
+
+.SlideShowImages {
+    width: 60%;
+
+}
+
+
+
+
+
+
+/*Slede show*/
+
+.HomeH {
+    padding: 5px;
+    margin: 10px;
+    display: inline-block;
+    flex-direction: column;
+    align-items: center;
+
+
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.HomeH a {
+    color: #fff;
+    /* Link color */
+    text-decoration: none;
+    margin: 30px 10px;
+    transition: color 0.1s ease;
+    font-size: 20px;
+    position: relative;
+
+}
+
+.HomeH a:hover {
+    color: #CB997E;
+}
+
+
+.HomeH a::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: darkred;
+    visibility: hidden;
+    transform: scaleX(0);
+    transition: all 0.3s ease-in-out 0s;
+}
+
+.HomeH a:hover::before {
+    visibility: visible;
+    transform: scaleX(1);
+}
+
+.HomeHdropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.HomeHdropdown-content {
+    display: none;
+    position: absolute;
+    background-color: whitesmoke;
+    min-width: 160px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+.HomeHdropdown:hover .HomeHdropdown-content {
+    display: block;
+}
+
+.HomeHdropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    display: block;
+    text-decoration: none;
+}
+
+.HomeHdropdown-content a:hover {
+    background-color: #00bcd4;
+    color: #333;
+}
+
+.Basketicon img {
+    width: 30px;
+
+    height: auto;
+}
+
+.HomePageIntroduction {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 10px;
+
+
+}
+
+#HomePageIntroductionText {
+    width: 40%;
+    flex: 1;
+    /*text-align: left;*/
+}
+
+#HomePageIntroductionText h4 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+#HomePageIntroductionText p {
+    font-size: 20px;
+    color: #555;
+}
+
+#HomePageIntroductionImage img {
+    max-width: 100%;
+    height: auto;
+    padding: 60px;
+    /* flex: 1;*/
+}
+
+.HomePageHealthBenefit {
+    background-color: #f4f4f4;
+    padding: 60px 30px;
+    text-align: left;
+
+}
+
+#HomePageHealthBenefitText {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+#HomePageHealthBenefitText ul {
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    float: right;
+    list-style: none;
+
+
+
+}
+
+#HomePageHealthBenefitTextGroup {
+    display: flex;
+    width: 100%;
+    text-align: center;
+}
+
+/* Style for each benefit group */
+#benefitGroup-1,
+#benefitGroup-2,
+#benefitGroup-3 {
+    list-style-type: none;
+    display: flex;
+    margin: 0 20px;
+    justify-content: center;
+}
+
+#benefitGroup-1 li,
+#benefitGroup-2 li,
+#benefitGroup-3 li {
+    position: relative;
+    padding-left: 17px;
+    margin-bottom: 10px;
+    margin-right: 15px;
+    font-family: cursive;
+    display: inline;
+    margin-left: 10px;
+
+
+}
+
+
+#benefitGroup-1 li::before,
+#benefitGroup-2 li::before,
+#benefitGroup-3 li::before {
+    content: "\2022";
+    /* Bullet point character */
+    color: #5cb85c;
+    /* Bullet point color */
+    font-size: 1.5em;
+    position: absolute;
+    left: 0;
+    top: 25%;
+    transform: translateY(-50%);
+}
+
+#HomePageHealthBenefitText h2 {
+    color: #333;
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+#HomePageHealthBenefitText p {
+    color: #555;
+    font-size: 1.2em;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    position: relative;
+    font-family: fantasy;
+    padding: 15px;
+}
+
+#HomePageHealthBenefitTextGroup {
+    text-align: justify;
+    display: flex;
+}
+
+#benefitGroup-1,
+#benefitGroup-2,
+#benefitGroup-3 {
+    list-style-type: none;
+    display: flex;
+    /* Display each group horizontally */
+    margin: 0 20px;
+    /* Adjust the margin between groups */
+}
+
+.HomePageHealthBenefit-1,
+.HomePageHealthBenefit-2,
+.HomePageHealthBenefit-3 {
+    padding: 15px;
+    flex: 1;
+    text-align: left;
+    margin: 9px;
+}
+
+.HomePageHealthBenefit-1 img,
+.HomePageHealthBenefit-2 img,
+.HomePageHealthBenefit-3 img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 80px;
+    /* Adjust the spacing between image and list */
+}
+
+#Video-1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1600px;
+    margin: 0 auto;
+    background-color: #f5f5f5;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
+#Video-1 h1,
+#Video-1 p {
+    flex: 1;
+    padding: 10px;
+}
+
+#Video-1 video {
+    max-width: 100%;
+    margin-left: 20px;
+}
+
+#Video-1 h1 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+#Video-1 p {
+    margin-right: 20px;
+    color: #666;
+}
+
+#Video-1 video {
+    max-width: 300px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Styles for the modal */
+#welcomeModal {
+    display: none;
+    justify-content: center;
+    width: 100%;
+    height: 1000px;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    z-index: 1;
+}
+
+.welcomeModal {
+    /*    transform: translate(-50%, -50%);*/
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.welcomeModal h5 {
+    color: #333;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+
+.welcomeModal p {
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+#close-id {
+    text-align: right;
+    float: inline-end;
+}
+
+#welcomeModal:target {
+    display: flex;
+}
+
+#close-id a {
+    color: #aaa;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+#close-id a:hover {
+    color: #333;
+}
+
+/* Style for the section with the "Special Offer" link */
+.MPB {
+    margin-top: 20px;
+    text-align: center;
+}
+
+@keyframes textAnimation {
+    0% {
+        color: #333;
+        /* Initial text color */
+        transform: scale(1);
+    }
+
+    50% {
+        color: #ff6600;
+        transform: scale(1.1);
+    }
+
+    100% {
+        color: #333;
+        /* Final text color */
+        transform: scale(1);
+    }
+}
+
+.MPB p {
+    color: #555;
+    animation: textAnimation 2s infinite;
+    font-size: 20px;
+}
+
+.MPB a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #848C8B;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.MPB a:hover {
+    background-color: #0056b3;
+}
+
+.social-media-icons a {
+    text-decoration: none;
+}
+
+.social-media-icons {
+    padding: 10px;
+}
+
+.social-media-icons img {
+    width: 30px;
+    border-radius: 10px;
+
+}
+
+/*Mobile view responsive design for Home*/
+@media only screen and (max-width: 768px) {
+    .HomePageSlideShow {
+        position: relative;
+        margin: auto;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        /* Adjust for stacking items in a column */
+        max-width: 100%;
+    }
+
+    header {
+        text-align: center;
+    }
+
+    .HomeHeaderT {
+        padding: 10px;
+    }
+
+    .SlideShowImages {
+        width: 100%;
+        display: flex;
+        animation: slideshow 10s infinite;
+        /* Adjust the duration according to your needs */
+        transition: transform 1s ease-in-out;
+
+    }
+
+    .SlideShowImages img {
+        opacity: 0;
+        transition: opacity 2s ease-in-out;
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+
+    @keyframes slideshow {
+        0% {
+            transform: translateX(0);
+        }
+
+        100% {
+            transform: translateX(-200%);
+            /* Adjust the percentage based on the number of slides */
+        }
+    }
+
+    .SlideShowImages div {
+        flex: 0 0 100%;
+        /* Fixed width for each div */
+    }
+
+
+    .SlideShow-1 img {
+        width: 700px;
+        height: 620px;
+    }
+
+    .SlideShow-2 img {
+        width: 700px;
+        height: 620px;
+    }
+
+    .SlideShow-3 img {
+        width: 700px;
+        height: 620px;
+    }
+
+    .SlideShow-4 img {
+        width: 700px;
+        height: 620px;
+    }
+
+    #slideshowtext {
+        left: 50%;
+        top: 20%;
+        width: 80%;
+        font-size: 20px;
+    }
+
+    .HomePageIntroduction {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 10px;
+    }
+
+    #HomePageIntroductionText {
+        width: 100%;
+    }
+
+    #HomePageIntroductionText h4 {
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    #HomePageIntroductionText p {
+        font-size: 18px;
+        color: #555;
+    }
+
+    #HomePageIntroductionImage img {
+        max-width: 100%;
+        height: auto;
+        padding: 20px;
+    }
+
+    .HomePageHealthBenefit {
+        padding: 30px 20px;
+    }
+
+    #HomePageHealthBenefitText {
+        padding: 10px;
+    }
+
+    #HomePageHealthBenefitText h2 {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    #HomePageHealthBenefitText p {
+        font-size: 16px;
+        line-height: 1.6;
+        margin-bottom: 15px;
+    }
+
+    #HomePageHealthBenefitTextGroup,
+    #benefitGroup-1,
+    #benefitGroup-2,
+    #benefitGroup-3 {
+        flex-direction: column;
+    }
+
+    .HomePageHealthBenefit-1 img,
+    .HomePageHealthBenefit-2 img,
+    .HomePageHealthBenefit-3 img {
+        max-width: 100%;
+        height: auto;
+        margin-bottom: 20px;
+    }
+
+    #Video-1 {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+    }
+
+    #Video-1 h1,
+    #Video-1 p {
+        padding: 10px;
+    }
+
+    #Video-1 video {
+        max-width: 100%;
+        margin: 20px 0;
+    }
+}
+
+/*Mobile view responsive design for Home*/
+
+
+
+
+
+
+/*Home Page*/
+/* Rising Desk*/
+.RisingDeskHeader {
+    display: flex;
+}
+
+#RisingDeskHDtext {
+    padding: 5px;
+    margin: 10px;
+    display: flex;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+#RisingDeskHDtext a {
+    color: #fff;
+    /* Link color */
+    text-decoration: none;
+    margin: 0 70px;
+    transition: color 0.1s ease;
+    font-size: 20px;
+    position: relative;
+
+}
+
+#RisingDeskHDtext a:hover {
+    color: #CB997E;
+}
+
+
+#RisingDeskHDtext a::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: darkred;
+    visibility: hidden;
+    transform: scaleX(0);
+    transition: all 0.3s ease-in-out 0s;
+}
+
+#RisingDeskHDtext a:hover::before {
+    visibility: visible;
+    transform: scaleX(1);
+}
+
+#RisingDeskIntroText {
+    background-color: #f0f0f0;
+    text-align: center;
+    padding: 4em;
+}
+
+#RisingDeskfeatures {
+    padding: 2em;
+    text-align: left;
+    margin: 10px;
+    font-size: 17px;
+}
+
+.desk-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.deskType1 {
+    box-sizing: border-box;
+    width: 30%;
+    /* Adjusted width to fit three desks in one row */
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.deskType2 {
+    box-sizing: border-box;
+    width: 30%;
+    /* Adjusted width to fit three desks in one row */
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.deskType3 {
+    box-sizing: border-box;
+    width: 30%;
+    /* Adjusted width to fit three desks in one row */
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.deskType1 img {
+    width: 400px;
+    height: auto;
+}
+
+.deskType2 img {
+    width: 400px;
+    height: auto;
+}
+
+.deskType3 img {
+    width: 430px;
+    height: auto;
+}
+
+.HeightAdjustableDesk {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.AD1 {
+    box-sizing: border-box;
+    width: 20%;
+    /* Adjusted width to fit three desks in one row */
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.AD2 {
+    box-sizing: border-box;
+    width: 20%;
+    /* Adjusted width to fit three desks in one row */
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.AD3 {
+    box-sizing: border-box;
+    width: 20%;
+    /* Adjusted width to fit three desks in one row */
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.AD4 {
+    box-sizing: border-box;
+    width: 20%;
+    /* Adjusted width to fit three desks in one row */
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.AD1 img {
+    width: 285px;
+    height: auto;
+}
+
+.AD2 img {
+    width: 280px;
+    height: auto;
+}
+
+.AD3 img {
+    width: 280px;
+    height: auto;
+}
+
+.AD4 img {
+    width: 280px;
+    height: 260px;
+}
+
+.footer {
+    width: 100%;
+}
+
+.container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+}
+
+.container h2 {
+    font-family: 'Roboto', sans-serif;
+    margin-left: 30px;
+}
+
+.container .about-us h2 {
+    margin-left: 10%;
+}
+
+.container .about-us li {
+    font-family: 'Roboto', sans-serif;
+    list-style-type: none;
+}
+
+.container .about-us p {
+    text-align: center;
+    font-family: auto;
+
+}
+
+.container .about-us li {
+    margin-bottom: 10px;
+}
+
+.container .store-info li {
+    list-style-type: none;
+    margin-bottom: 5px;
+}
+
+.container .store-info a {
+    font-family: 'Roboto', sans-serif;
+
+}
+
+.container .products li {
+    list-style-type: none;
+    margin-bottom: 5px;
+}
+
+.container .products a {
+    font-family: 'Roboto', sans-serif;
+
+}
+
+.container .share li {
+    list-style-type: none;
+    margin-bottom: 15px;
+}
+
+.container .share ul {
+    justify-content: center;
+}
+
+.copyright-text p {
+    text-align: center;
+    color: var(--main-color);
+}
+
+
+.container {
+    display: flex;
+    justify-content: space-between;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+a {
+    position: relative;
+    text-decoration: none;
+    color: #333;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #CB997E;
+}
+
+a::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: #CB997E;
+    visibility: hidden;
+    transform: scaleX(0);
+    transition: all 0.3s ease-in-out;
+}
+
+a:hover::before {
+    visibility: visible;
+    transform: scaleX(1);
+}
+
+/* Mobile Styles */
+@media only screen and (max-width: 767px) {
+    .RisingDeskHeader {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #RisingDeskHDtext {
+        padding: 5px;
+        margin: 10px;
+        text-align: center;
+        display: block;
+    }
+
+    #RisingDeskHDtext a {
+        margin: 0 10px;
+    }
+
+    .desk-container,
+    .HeightAdjustableDesk {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .deskType1,
+    .deskType2,
+    .deskType3,
+    .AD1,
+    .AD2,
+    .AD3,
+    .AD4 {
+        width: 90%;
+        margin-bottom: 20px;
+    }
+
+    .deskType1 img,
+    .deskType2 img,
+    .deskType3 img,
+    .AD1 img,
+    .AD2 img,
+    .AD3 img,
+    .AD4 img {
+        width: 100%;
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .container .about-us h2 {
+        margin-left: 0;
+    }
+
+    .container .about-us,
+    .container .store-info,
+    .container .products,
+    .container .share {
+        text-align: center;
+    }
+}
+
+.DeskEQ {
+    margin: 20px;
+}
+
+.DeskEQ img {
+    width: 400px;
+    height: auto;
+
+}
+
+
+/* Rising Desk*/
+
+/*For ContactUsPage*/
+
+
+.CUP-Header {
+    display: flex;
+}
+
+.CUPNav {
+    padding: 5px;
+    margin: 10px;
+    display: inline-block;
+
+
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.CUPNav a {
+    color: #fff;
+    /* Link color */
+    text-decoration: none;
+    margin: 0 70px;
+    transition: color 0.1s ease;
+    font-size: 20px;
+    position: relative;
+
+}
+
+.CUPNav a:hover {
+    color: #CB997E;
+}
+
+
+.CUPNav a::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: darkred;
+    visibility: hidden;
+    transform: scaleX(0);
+    transition: all 0.3s ease-in-out 0s;
+}
+
+.CUPNav a:hover::before {
+    visibility: visible;
+    transform: scaleX(1);
+}
+
+.contact-form {
+    max-width: 400px;
+    margin: 0 auto;
+    background-color: #f4f4f4;
+    padding: 1em;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 0.5em;
+    color: #333;
+}
+
+input,
+textarea {
+    padding: 0.5em;
+    margin-bottom: 1em;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+button {
+    background-color: #333;
+    color: #fff;
+    padding: 0.5em;
+    cursor: pointer;
+    border: none;
+    border-radius: 3px;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+.CUPIntro1 {
+    text-align: center;
+    margin: 120px;
+}
+
+.CUPtext {
+    margin: 20px;
+    padding: 20px;
+}
+
+.social-media-iconsforCUP {
+    width: 5px;
+    height: auto;
+    display: flex;
+}
+
+.social-icons {
+    margin-top: 1em;
+}
+
+.icon {
+    display: inline-block;
+    transition: transform 0.3s ease-in-out;
+}
+
+.icon:hover {
+    transform: scale(1.2);
+}
+
+.social-media-iconsforCUP img {
+    width: 40px;
+    padding: 10px;
+}
+
+.background-containerCUP {
+    background-image: url('images/make-minimalist-standing-desk-setup-2525-1627529503167.jpg');
+    position: fixed;
+    z-index: -1;
+}
+
+.background-containerCUP img {
+    height: 750px;
+    width: 1550px;
+}
+
+@media only screen and (max-width: 768px) {
+    .CUP-Header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .CUPNav {
+        padding: 5px;
+        margin: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .CUPNav a {
+        margin: 10px 0;
+    }
+
+    .contact-form {
+        max-width: 100%;
+        margin: 0 auto;
+    }
+
+    .CUPIntro1 {
+        margin: 20px;
+    }
+
+    .CUPtext {
+        margin: 20px;
+        padding: 20px;
+    }
+
+    .social-media-iconsforCUP {
+        display: flex;
+        justify-content: center;
+    }
+
+    .social-media-iconsforCUP img {
+        width: 30px;
+        padding: 10px;
+    }
+
+    .background-containerCUP img {
+        width: 100%;
+        height: auto;
+    }
+
+    @media screen and (max-width: 768px) {
+        .CUPNav a {
+            margin: 5px 0;
+        }
+
+        .contact-form {
+            max-width: 100%;
+        }
+
+        .CUPIntro1 {
+            margin: 10px;
+        }
+
+        .CUPtext {
+            margin: 10px;
+            padding: 10px;
+        }
+
+        .social-media-iconsforCUP img {
+            width: 20px;
+            padding: 5px;
+        }
+
+        .background-containerCUP img {
+            height: auto;
+        }
+    }
+
+}
+
+/* ContactUsPage*/
+/* Basket*/
+.BasketHeader {
+    display: flex;
+    padding: 20px;
+    text-align: center;
+    opacity: 0;
+    animation: fadeIn 1s forwards;
+}
+
+#BasketHd {
+    padding: 5px;
+    margin: 10px;
+    display: inline-block;
+
+
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+#BasketHd a {
+    color: #fff;
+    /* Link color */
+    text-decoration: none;
+    margin: 0 70px;
+    transition: color 0.1s ease;
+    font-size: 20px;
+    position: relative;
+
+}
+
+#BasketHd a:hover {
+    color: #CB997E;
+}
+
+
+#BasketHd a::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: darkred;
+    visibility: hidden;
+    transform: scaleX(0);
+    transition: all 0.3s ease-in-out 0s;
+}
+
+#BasketHd a:hover::before {
+    visibility: visible;
+    transform: scaleX(1);
+}
+
+.basket-item img {
+    width: 100%;
+    height: auto;
+}
+
+.basket-item p {
+    padding: 10px;
+}
+
+.basket-cost {
+    margin: 10px;
+    background-color: lightgrey;
+    border-radius: 20px;
+    box-shadow: 5px 5px 5px grey;
+}
+
+.btn-basket {
+    margin: 10px;
+    padding: 10px;
+    background-color: #1d3a4d;
+    border-radius: 10px;
+    border: 1px solid darkgray;
+    color: white;
+}
+
+/*Basket*/
+
+
+/*Health Benefit*/
+
+.HealthBenefitIntroT {
+    margin: 20px;
+    text-align: center;
+}
+
+#HealthBenetext-1 {
+    margin: 20px;
+    line-height: 30px;
+    width: 50%;
+}
+
+.HealthBenefit-1 {
+    display: flex;
+}
+
+#HealthBeneImg-1 img {
+    height: 400px;
+    width: 600px;
+
+}
+
+.HealthBenefit-3 {
+    display: flex;
+}
+
+#HealthBeneImg-3 img {
+    height: auto;
+    width: 50px;
+}
+
+.HealthBenefit-2 h3 {
+    margin: 20px;
+}
+
+.HealthBenefit-2 img {
+    margin: 20px;
+    max-width: 100%;
+    height: auto;
+}
+
+#HealthBenetext-2 {
+    margin: 20px;
+    line-height: 30px;
+    width: 50%;
+    flex: 1;
+}
+
+#HealthBeneImgandTextCon-2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+#HealthBeneImg-3 img {
+    height: auto;
+    width: 700px;
+}
+
+#HealthBenetext-3 {
+    margin: 20px;
+    line-height: 30px;
+    width: 50%;
+}
+
+.HealthBenefit-4 h3 {
+    margin: 5px;
+}
+
+.HealthBenefit-4 img {
+    margin: 5px;
+    max-width: 400px;
+    height: auto;
+}
+
+#HealthBenetext-4 {
+    margin: 20px;
+    line-height: 30px;
+    width: 50%;
+    flex: 1;
+}
+
+.HealthBenefit-5 img {
+    margin: 5px;
+    width: 450px;
+    height: 500px;
+}
+
+#HealthBenetext-5 {
+    margin: 20px;
+    line-height: 30px;
+    width: 50%;
+    flex: 1;
+}
+
+.HealthBenefit-6 img {
+    margin: 5px;
+    width: 400px;
+    height: auto;
+}
+
+#HealthBenetext-6 {
+    margin: 10px;
+    line-height: 30px;
+    width: 50%;
+    flex: 1;
+}
+
+
+.DifferentSD-HealthBN {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.HealthBenefit-2 {
+    flex: 1;
+    margin-right: 20px;
+}
+
+.HealthBeneImg-6 {
+    max-width: 100%;
+}
+
+
+
+.HealthBeneVid-1 h2 {
+    margin: 10px;
+
+}
+
+.HealthBeneVid h2 {
+    margin: 10px;
+}
+
+.HealthBeneVid {
+    padding-top: 5px;
+    margin: 20px;
+}
+
+/* Mobile view responsive design for HealthBenefits Page*/
+@media screen and (max-width: 768px) {
+
+    header,
+    footer {
+        box-sizing: border-box;
+        width: 100%;
+        padding: 20px 10px;
+    }
+
+    /* Common styles for smaller screens and larger screens */
+    .HealthBenefitIntroT,
+    #HealthBenetext-1,
+    .HealthBenefit-1,
+    .HealthBenefit-2,
+    #HealthBenetext-2,
+    #HealthBeneImgandTextCon-2,
+    .DifferentSD-HealthBN,
+    .HealthBeneVid-1,
+    .HealthBeneVid {
+        box-sizing: border-box;
+    }
+
+    .HealthBenefitIntroT,
+    .HealthBenefit-1,
+    .HealthBenefit-2,
+    .DifferentSD-HealthBN,
+    .HealthBeneVid-1,
+    .HealthBeneVid {
+        margin: 10px;
+    }
+
+    .HealthBenefitIntroT {
+        text-align: center;
+    }
+
+    #HealthBenetext-1,
+    #HealthBenetext-2 {
+        line-height: 20px;
+        width: 100%;
+    }
+
+    .DifferentSD-HealthBN {
+        display: flex;
+        flex-wrap: wrap;
+
+    }
+
+    #HealthBeneImg-5 img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    #HealthBeneImg-6 img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    #HealthBeneImg-7 img {
+        max-width: 100%;
+        height: auto;
+    }
+
+
+
+    #BasketHd {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+    }
+
+
+
+
+
+
+    /* Responsive styles for smaller screens */
+
+    #HealthBenetext-1,
+    #HealthBenetext-2 {
+        width: 100%;
+    }
+
+    #HealthBeneImg-1 img,
+    #HealthBeneImg-3 img,
+    #HealthBeneImg-6 img {
+        height: auto;
+    }
+
+
+
+}
+
+/* Mobile view responsive design for HealthBenefits Page*/
+
+
+/*Health Benefit*/
+
+/*Customer Your Desk*/
+.desk-configurator {
+    padding: 20px 0;
+}
+
+.desk-option {
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+}
+
+#customize-form label {
+    width: 150px;
+}
+
+#customize-form select,
+input {
+    padding: 10px;
+    margin-left: 10px;
+    width: 200px;
+}
+
+
+#customize-form button {
+    background-color: #4caf50;
+    color: #fff;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.CMD p {
+    margin-left: 350px;
+    font-family: revert-layer;
+    width: 50%;
+    text-align: center;
+}
+
+.CMD h2 {
+    margin: 20px;
+    width: 100%;
+    text-align: center;
+}
+
+@media screen and (max-width: 768px) {
+    .container-1 {
+        width: 90%;
+    }
+
+    .CMD p {
+        margin-left: 150px;
+        font-family: revert-layer;
+        width: 50%;
+        text-align: center;
+    }
+}
+
+#customize-form button {
+    width: 40%;
+}
+
+#customize-form {
+    margin: 25px;
+}
+
+
+
+
+
+
+/*Customer Your Desk*/
+
+
+
+/* --- responsive --- */
+
+.row::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+[class*="col-"] {
+    float: left;
+    padding: 10px;
+}
+
+
+@media only screen and (min-width: 800px) {
+
+    /* For desktop: > 800 */
+    .col-l-1 {
+        width: 8.33%;
+    }
+
+    .col-l-2 {
+        width: 16.66%;
+    }
+
+    .col-l-3 {
+        width: 25%;
+    }
+
+    .col-l-4 {
+        width: 33.33%;
+    }
+
+    .col-l-5 {
+        width: 41.66%;
+    }
+
+    .col-l-6 {
+        width: 50%;
+    }
+
+    .col-l-7 {
+        width: 58.33%;
+    }
+
+    .col-l-8 {
+        width: 66.66%;
+    }
+
+    .col-l-9 {
+        width: 75%;
+    }
+
+    .col-l-10 {
+        width: 83.33%;
+    }
+
+    .col-l-11 {
+        width: 91.66%;
+    }
+
+    .col-l-12 {
+        width: 100%;
+    }
+}
+
+@media only screen and (min-width: 550px) and (max-width: 799px) {
+
+    /* For tablet: > 550  and  < 799 */
+    .col-m-1 {
+        width: 8.33%;
+    }
+
+    .col-m-2 {
+        width: 16.66%;
+    }
+
+    .col-m-3 {
+        width: 25%;
+    }
+
+    .col-m-4 {
+        width: 33.33%;
+    }
+
+    .col-m-5 {
+        width: 41.66%;
+    }
+
+    .col-m-6 {
+        width: 50%;
+    }
+
+    .col-m-7 {
+        width: 58.33%;
+    }
+
+    .col-m-8 {
+        width: 66.66%;
+    }
+
+    .col-m-9 {
+        width: 75%;
+    }
+
+    .col-m-10 {
+        width: 83.33%;
+    }
+
+    .col-m-11 {
+        width: 91.66%;
+    }
+
+    .col-m-12 {
+        width: 100%;
+    }
+}
+
+@media only screen and (max-width: 430px) {
+
+    /* For mobiles: < 549 */
+    .col-s-1 {
+        width: 8.33%;
+    }
+
+    .col-s-2 {
+        width: 16.66%;
+    }
+
+    .col-s-3 {
+        width: 25%;
+    }
+
+    .col-s-4 {
+        width: 33.33%;
+    }
+
+    .col-s-5 {
+        width: 41.66%;
+    }
+
+    .col-s-6 {
+        width: 50%;
+    }
+
+    .col-s-7 {
+        width: 58.33%;
+    }
+
+    .col-s-8 {
+        width: 66.66%;
+    }
+
+    .col-s-9 {
+        width: 75%;
+    }
+
+    .col-s-10 {
+        width: 83.33%;
+    }
+
+    .col-s-11 {
+        width: 91.66%;
+    }
+
+    .col-s-12 {
+        width: 100%;
+    }
+
+
+}
+
+/* ------------------- */
